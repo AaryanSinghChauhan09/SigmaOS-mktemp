@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mktemp"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "mktemp(1)-compatible filesystem operation"
+upstream = []
+
+[contract]
+provides = ["mktemp"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "mktemp integration tests green"
+next_milestone = "Maintained"
