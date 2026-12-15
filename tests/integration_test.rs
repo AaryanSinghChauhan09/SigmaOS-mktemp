@@ -260,8 +260,8 @@ fn assert_case(args: &[&str], template: &[u8]) {
     let ours_dir = shim_dir(Path::new(exe), "ours");
     let gnu_dir = shim_dir(Path::new("/usr/bin/mktemp"), "gnu");
 
-    let gdir = std::env::temp_dir().join(format!("mktg-{}", std::process::id()));
-    let sdir = std::env::temp_dir().join(format!("mkts-{}", std::process::id()));
+    let gdir = std::env::temp_dir().join(format!("mktcase-g-{}", std::process::id()));
+    let sdir = std::env::temp_dir().join(format!("mktcase-s-{}", std::process::id()));
     let _ = fs::remove_dir_all(&gdir);
     let _ = fs::remove_dir_all(&sdir);
     fs::create_dir_all(&gdir).unwrap();
