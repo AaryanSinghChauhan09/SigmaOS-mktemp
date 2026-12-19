@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mktemp-maintenance
-description: Maintain SigmaOS-mktemp (system): mktemp(1)-compatible filesystem operation
+description: "Maintain SigmaOS-mktemp (system): mktemp(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-mktemp Maintenance & Parity Skill
