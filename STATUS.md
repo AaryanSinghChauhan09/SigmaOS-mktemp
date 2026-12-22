@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mktemp
+- Provides:  `mktemp`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
